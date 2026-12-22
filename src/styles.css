@@ -1,0 +1,97 @@
+:root {
+  color: #242927;
+  background: #f5f4ee;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 62rem;
+  margin: 3rem auto;
+  padding: 0 1.25rem;
+}
+
+h1 {
+  margin: 0;
+  color: #173c33;
+  font: 2.8rem/1.15 Georgia, serif;
+}
+
+h2 {
+  margin: 0 0 .45rem;
+  font-size: 1.12rem;
+}
+
+p {
+  margin: .2rem 0;
+}
+
+header p {
+  margin: .8rem 0 1.25rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+
+button {
+  padding: .5rem .75rem;
+  border: 1px solid #407263;
+  border-radius: .35rem;
+  background: #fff;
+  color: #173c33;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:first-child,
+button[aria-pressed="true"] {
+  background: #173c33;
+  color: #fff;
+}
+
+button:focus-visible {
+  outline: 3px solid #af5b19;
+  outline-offset: 3px;
+}
+
+button:disabled {
+  opacity: .6;
+  cursor: default;
+}
+
+.connection {
+  margin: 1rem 0 .25rem;
+  color: #385448;
+}
+
+.views {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .75rem;
+}
+
+.card {
+  margin-top: .75rem;
+  padding: 1rem;
+  border: 1px solid #c9cfc5;
+  border-radius: .5rem;
+  background: #fffcf6;
+}
+
+.record {
+  font: 1.35rem/1.3 Georgia, serif;
+}
+
+.inventory,
+.muted {
+  color: #46564f;
+}
+
+.trace {
+  margin: .5rem 0 0;
+  padding-left: 1.5rem;
+  font: .9rem/1.65 ui-monospace, monospace;
+  overflow-wrap: anywhere;
+}
